@@ -194,6 +194,3 @@ col2.plotly_chart(fig_employer, use_container_width=True)
 # --- Full data table ---
 st.subheader("Full Placement Data")
 st.dataframe(df, use_container_width=True)
-
-
-
